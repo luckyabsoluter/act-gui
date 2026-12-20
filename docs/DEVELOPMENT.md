@@ -78,7 +78,6 @@ Runtime state belongs in the user's application data directory, not in the curre
 ### Dependency Security
 
 - act v0.2.96 supports the upstream `go-archive` compression API. The project uses the official v0.3.3 module, which includes the fix for [GO-2026-6253](https://pkg.go.dev/vuln/GO-2026-6253).
-- [GO-2026-5932](https://pkg.go.dev/vuln/GO-2026-5932) concerns the unmaintained `golang.org/x/crypto/openpgp` packages. The current application dependency graph uses `github.com/ProtonMail/go-crypto/openpgp` instead. Module-only scans can still report the advisory because other `golang.org/x/crypto` packages are required.
 
 ### General
 
